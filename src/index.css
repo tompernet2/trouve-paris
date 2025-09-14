@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: NexaLight;
+    src: url("/src/assets/Nexa-ExtraLight.ttf");
+}
+
+@font-face {
+    font-family: NexaHeavy;
+    src: url("/src/assets/Nexa-Heavy.ttf");
+}
+
+@theme{
+    --font-primary: NexaLight, sans-serif;
+    --font-secondary: NexaHeavy, sans-serif;
+}
+
+
+@theme {
+  --color-primary: #5f259f; 
+  --color-secondary: #F0E8F9; 
+}
